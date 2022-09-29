@@ -1,1 +1,1 @@
-## Usage
+## `Template Panel`
