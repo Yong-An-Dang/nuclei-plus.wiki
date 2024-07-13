@@ -1,1 +1,1 @@
-Welcome to the nuclei-plus wiki!
+# 欢迎使用 nuclei‐plus
